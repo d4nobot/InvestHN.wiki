@@ -1,0 +1,1 @@
+En este repositorio encontrarás toda la información subida y eliminada de servidores Hondureños con el fin de centralizar la información que algún momento fue eliminada por X o Y razón. 
